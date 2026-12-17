@@ -1,0 +1,156 @@
+[
+  {
+    "phase_id": 0,
+    "measured": {
+      "dataset": "fast_WNMA_self_adjust_air_PS-LDPE_106.0deg_2026-02-23_12-57-24.nhf",
+      "phase_id": 0,
+      "n_pixels": 11976,
+      "area_pct": 73.1,
+      "modulus_dmt_gpa_median": 0.0312,
+      "modulus_dmt_gpa_iqr": 5.5803,
+      "modulus_jkr_gpa_median": 0.0242,
+      "adhesion_nN_median": 14.565,
+      "adhesion_nN_iqr": 3.449,
+      "dissipation_aJ_median": 3578.9,
+      "indentation_nm_median": 28.58,
+      "topography_nm_median": 3.33,
+      "mean_entropy": 0.0,
+      "tabor_mu": 27.331,
+      "work_of_adhesion_mJ_m2": 231.81,
+      "contact_regime": "JKR"
+    },
+    "stiffness_contrast_vs_softest": 1.0,
+    "top_candidate": "Low-Density Polyethylene (LDPE \u2014 semi-crystalline elastomer)",
+    "candidates": [
+      {
+        "candidate_polymer": "Low-Density Polyethylene (LDPE \u2014 semi-crystalline elastomer)",
+        "composite_score": 0.941,
+        "modulus_match": 0.832,
+        "contrast_match": 1.0,
+        "tabor_match": 1.0,
+        "literature_hits": 5
+      },
+      {
+        "candidate_polymer": "Polydimethylsiloxane (PDMS \u2014 soft rubbery elastomer)",
+        "composite_score": 0.93,
+        "modulus_match": 1.0,
+        "contrast_match": 0.72,
+        "tabor_match": 1.0,
+        "literature_hits": 6
+      },
+      {
+        "candidate_polymer": "Polymer Interphase / Tip-Convolved Transition Region",
+        "composite_score": 0.603,
+        "modulus_match": 0.832,
+        "contrast_match": 0.5,
+        "tabor_match": 0.6,
+        "literature_hits": 1
+      }
+    ],
+    "supporting_papers": [
+      {
+        "title": "Discrimination of adhesion and viscoelasticity from nanoscale maps of polymer surfaces using bimodal atomic force microscopy.",
+        "year": null,
+        "authors": "Rajabifar, Bahram, Bajaj, Anil, Reifenberger, Ronald, Proksch, Roger",
+        "doi_or_arxiv": "10.1039/d1nr03437e"
+      },
+      {
+        "title": "Different directional energy dissipation of heterogeneous polymers in bimodal atomic force microscopy.",
+        "year": null,
+        "authors": "Tan, Xinfeng, Guo, Dan, Luo, Jianbin",
+        "doi_or_arxiv": "10.1039/c9ra03995c"
+      },
+      {
+        "title": "Nanomechanical mapping in air or vacuum using multi-harmonic signals in tapping mode atomic force microscopy.",
+        "year": null,
+        "authors": "Huda Shaik, Nurul, G Reifenberger, Ronald, Raman, Arvind",
+        "doi_or_arxiv": "10.1088/1361-6528/ab9390"
+      },
+      {
+        "title": "Quantitative Nanomechanical Mapping of Polyolefin Elastomer at Nanoscale with Atomic Force Microscopy.",
+        "year": null,
+        "authors": "Zhang, Shuting, Weng, Yihui, Ma, Chunhua",
+        "doi_or_arxiv": "10.1186/s11671-021-03568-1"
+      }
+    ],
+    "valency_status": "connected",
+    "tabor_audit_note": "Measured Tabor parameter mu_T = 27.33 -> JKR regime (tip-invariant stiffness contrast = 1.0x softest phase; absolute E assumes nominal R_tip = 10 nm). JKR adhesive contact mechanics is physically required; DMT slightly overestimates E*."
+  },
+  {
+    "phase_id": 1,
+    "measured": {
+      "dataset": "fast_WNMA_self_adjust_air_PS-LDPE_106.0deg_2026-02-23_12-57-24.nhf",
+      "phase_id": 1,
+      "n_pixels": 4408,
+      "area_pct": 26.9,
+      "modulus_dmt_gpa_median": 6.1673,
+      "modulus_dmt_gpa_iqr": 1.044,
+      "modulus_jkr_gpa_median": 4.3739,
+      "adhesion_nN_median": 17.939,
+      "adhesion_nN_iqr": 2.923,
+      "dissipation_aJ_median": 3712.02,
+      "indentation_nm_median": 0.8,
+      "topography_nm_median": 3.86,
+      "mean_entropy": 0.0,
+      "tabor_mu": 0.926,
+      "work_of_adhesion_mJ_m2": 285.51,
+      "contact_regime": "Maugis-Dugdale Transition"
+    },
+    "stiffness_contrast_vs_softest": 197.7,
+    "top_candidate": "Polystyrene (PS \u2014 glassy polymer)",
+    "candidates": [
+      {
+        "candidate_polymer": "Polystyrene (PS \u2014 glassy polymer)",
+        "composite_score": 0.893,
+        "modulus_match": 0.884,
+        "contrast_match": 1.0,
+        "tabor_match": 1.0,
+        "literature_hits": 2
+      },
+      {
+        "candidate_polymer": "Poly(methyl methacrylate) (PMMA \u2014 stiff glassy polymer)",
+        "composite_score": 0.875,
+        "modulus_match": 0.989,
+        "contrast_match": 0.78,
+        "tabor_match": 1.0,
+        "literature_hits": 2
+      },
+      {
+        "candidate_polymer": "Low-Density Polyethylene (LDPE \u2014 semi-crystalline elastomer)",
+        "composite_score": 0.556,
+        "modulus_match": 0.375,
+        "contrast_match": 0.5,
+        "tabor_match": 0.5,
+        "literature_hits": 4
+      }
+    ],
+    "supporting_papers": [
+      {
+        "title": "Discrimination of adhesion and viscoelasticity from nanoscale maps of polymer surfaces using bimodal atomic force microscopy.",
+        "year": null,
+        "authors": "Rajabifar, Bahram, Bajaj, Anil, Reifenberger, Ronald, Proksch, Roger",
+        "doi_or_arxiv": "10.1039/d1nr03437e"
+      },
+      {
+        "title": "Different directional energy dissipation of heterogeneous polymers in bimodal atomic force microscopy.",
+        "year": null,
+        "authors": "Tan, Xinfeng, Guo, Dan, Luo, Jianbin",
+        "doi_or_arxiv": "10.1039/c9ra03995c"
+      },
+      {
+        "title": "Nanomechanical mapping in air or vacuum using multi-harmonic signals in tapping mode atomic force microscopy.",
+        "year": null,
+        "authors": "Huda Shaik, Nurul, G Reifenberger, Ronald, Raman, Arvind",
+        "doi_or_arxiv": "10.1088/1361-6528/ab9390"
+      },
+      {
+        "title": "Quantitative Nanomechanical Mapping of Polyolefin Elastomer at Nanoscale with Atomic Force Microscopy.",
+        "year": null,
+        "authors": "Zhang, Shuting, Weng, Yihui, Ma, Chunhua",
+        "doi_or_arxiv": "10.1186/s11671-021-03568-1"
+      }
+    ],
+    "valency_status": "connected",
+    "tabor_audit_note": "Measured Tabor parameter mu_T = 0.93 -> Maugis-Dugdale Transition regime (tip-invariant stiffness contrast = 197.7x softest phase; absolute E assumes nominal R_tip = 10 nm). DMT / Maugis-Dugdale mechanics is physically consistent."
+  }
+]

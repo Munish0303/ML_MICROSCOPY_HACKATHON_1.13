@@ -1,0 +1,6 @@
+scenario,k_true,k_estimated,k_exact,k_votes,ARI,NMI,silhouette,interphase_pct,artifact_flags
+Synthetic_K1,1,1,True,"{'bic': 1, 'icl': 1, 'dpgmm': 1, 'raw_consensus': 1, 'k_physical': 1}",1.0,1.0,0.0,0.0,[]
+Synthetic_K2,2,2,True,"{'bic': 2, 'icl': 2, 'dpgmm': 2, 'raw_consensus': 2, 'k_physical': 2}",0.9699,0.9369,0.5563,0.34,[]
+Synthetic_K3,3,4,False,"{'bic': 3, 'icl': 4, 'dpgmm': 4, 'raw_consensus': 4, 'k_physical': 4}",0.7765,0.7775,0.5887,0.2,['TOPO_SLOPE_CROSSTALK_WARNING']
+Synthetic_K4,4,6,False,"{'bic': 6, 'icl': 6, 'dpgmm': 5, 'raw_consensus': 6, 'k_physical': 6}",0.6944,0.6936,0.5179,0.05,"['TIP_JUMP_BANDING_WARNING', 'TOPO_SLOPE_CROSSTALK_WARNING', 'TOPO_SLOPE_CROSSTALK_WARNING']"
+Synthetic_K1_TipJump,1,1,True,"{'bic': 2, 'icl': 2, 'dpgmm': 2, 'raw_consensus': 2, 'k_physical': 1}",1.0,1.0,0.3389,0.0,"['TIP_JUMP_BANDING_WARNING', 'TIP_JUMP_BANDING_WARNING']"

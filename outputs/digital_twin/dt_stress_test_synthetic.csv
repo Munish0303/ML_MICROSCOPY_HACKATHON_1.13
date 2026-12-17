@@ -1,0 +1,9 @@
+regime,artefact_family,ref_k,estimated_k,k_preserved,ARI_vs_ref,silhouette,interphase_pct,n_flags,flag_codes
+Clean_Reference,none,2,2,True,0.9757,0.439,0.39,0,
+BluntTip_r0.04,real_tip,2,2,True,0.8514,0.5188,1.46,0,
+BluntTip_r0.10,real_tip,2,2,True,0.4902,0.7435,1.54,2,"TIP_JUMP_BANDING_WARNING,TIP_JUMP_BANDING_WARNING"
+BluntTip_r0.20,real_tip,2,2,True,0.3805,0.8567,1.17,3,"TIP_JUMP_BANDING_WARNING,TIP_JUMP_BANDING_WARNING,TOPO_SLOPE_CROSSTALK_WARNING"
+DoubleTip_w0.35,tip_doubling,2,2,True,0.5796,0.5176,1.78,0,
+DoubleTip_w0.70,tip_doubling,2,2,True,0.6018,0.5702,2.76,0,
+PID_Slow_I5,real_PID,2,2,True,0.9384,0.4433,0.44,0,
+PID_Lag_I2,real_PID,2,2,True,0.8696,0.4678,0.9,0,

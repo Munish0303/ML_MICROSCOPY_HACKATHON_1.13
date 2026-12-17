@@ -1,0 +1,565 @@
+{
+  "mcp_url": "https://labs.valency.io/mcp",
+  "timestamp_utc": "2026-12-15T23:17:37.673358+00:00",
+  "connection_status": "connected",
+  "available_tools": [
+    "search_by_title",
+    "search_by_abstract",
+    "search_by_abstract_batch",
+    "search_by_author",
+    "search_by_category",
+    "filter_by_date_range",
+    "filter_by_categories",
+    "filter_papers_with_doi",
+    "analyze_corpus_metrics",
+    "identify_research_domains",
+    "identify_prolific_authors",
+    "count_papers",
+    "semantic_search_papers",
+    "find_similar_papers",
+    "get_citing_papers",
+    "export_papers_json",
+    "export_papers_csv",
+    "export_papers_bibtex",
+    "get_paper_versions",
+    "get_paper_by_id",
+    "search_by_venue",
+    "search_by_comments",
+    "filter_by_license",
+    "get_publication_trends",
+    "get_publication_trends_batch",
+    "get_keyword_trends",
+    "get_author_coauthors",
+    "get_author_profile",
+    "compare_authors",
+    "batch_author_categories",
+    "get_author_papers",
+    "search_cross_category",
+    "export_from_filter",
+    "get_field_coverage",
+    "list_sources",
+    "submit_feedback"
+  ],
+  "query_results": [
+    {
+      "query": {
+        "query_id": "Q_1_PRIORS_01",
+        "stage": "1_polymer_priors",
+        "target_id": "GLOBAL",
+        "tool_name": "semantic_search_papers",
+        "arguments": {
+          "query": "atomic force microscopy nanomechanical mapping PS-LDPE polymer blend PS LDPE Young modulus adhesion dissipation",
+          "limit": 6
+        },
+        "scientific_rationale": "Retrieve peer-reviewed AFM nanomechanical reference benchmarks for phase-separated polymer blends."
+      },
+      "tool_called": "semantic_search_papers",
+      "status": "ok",
+      "papers": [
+        {
+          "paper_id": "34647552",
+          "title": "Discrimination of adhesion and viscoelasticity from nanoscale maps of polymer surfaces using bimodal atomic force microscopy.",
+          "year": null,
+          "authors": "Rajabifar, Bahram, Bajaj, Anil, Reifenberger, Ronald, Proksch, Roger",
+          "doi_or_arxiv": "10.1039/d1nr03437e",
+          "abstract_snippet": "The simultaneous excitation and measurement of two eigenmodes in bimodal atomic force microscopy (AFM) during sub-micron scale surface imaging augments the number of observables at each pixel of the image compared to the normal tapping mode. However, a comprehensive connection between the bimodal AFM observables and the surface adhesive and viscoelastic properties of polymer samples remains elusive. To address this gap, we first propose an algorithm that systematically accommodates surface forces and linearly viscoelastic three-dimensional deformation computed via Attard's model into the bimod",
+          "source_query_id": "Q_1_PRIORS_01",
+          "relevance_score": 0.0
+        },
+        {
+          "paper_id": "35529235",
+          "title": "Different directional energy dissipation of heterogeneous polymers in bimodal atomic force microscopy.",
+          "year": null,
+          "authors": "Tan, Xinfeng, Guo, Dan, Luo, Jianbin",
+          "doi_or_arxiv": "10.1039/c9ra03995c",
+          "abstract_snippet": "Dynamic force microscopy (DFM) has become a multifunctional and powerful technique for the study of the micro-nanoscale imaging and force detection, especially in the compositional and nanomechanical properties of polymers. The energy dissipation between the tip and sample is a hot topic in current materials science research. The out-of-plane interaction can be measured by the most commonly used tapping mode DFM, which exploits the flexural eigenmodes of the cantilever and a sharp tip vibrating perpendicular to the sample surface. However, the in-plane interaction cannot be detected by the tap",
+          "source_query_id": "Q_1_PRIORS_01",
+          "relevance_score": 0.0
+        },
+        {
+          "paper_id": "32413884",
+          "title": "Nanomechanical mapping in air or vacuum using multi-harmonic signals in tapping mode atomic force microscopy.",
+          "year": null,
+          "authors": "Huda Shaik, Nurul, G Reifenberger, Ronald, Raman, Arvind",
+          "doi_or_arxiv": "10.1088/1361-6528/ab9390",
+          "abstract_snippet": "We present a method by which multi-harmonic signals acquired during a normal tapping mode (amplitude modulated) AFM scan of a sample in air or vacuum with standard microcantilevers can be used to map quantitatively the local mechanical properties of the sample such as elastic modulus, adhesion, and indentation. The approach is based on the observation that during the tapping mode operation in air or vacuum, the 0th and 2nd harmonic signals of microcantilever vibration are encountered under most operating conditions and can be mapped with sufficient signal to noise ratio. By measuring the ampli",
+          "source_query_id": "Q_1_PRIORS_01",
+          "relevance_score": 0.0
+        },
+        {
+          "paper_id": "34216298",
+          "title": "Quantitative Nanomechanical Mapping of Polyolefin Elastomer at Nanoscale with Atomic Force Microscopy.",
+          "year": null,
+          "authors": "Zhang, Shuting, Weng, Yihui, Ma, Chunhua",
+          "doi_or_arxiv": "10.1186/s11671-021-03568-1",
+          "abstract_snippet": "Elastomeric nanostructures are normally expected to fulfill an explicit mechanical role and therefore their mechanical properties are pivotal to affect material performance. Their versatile applications demand a thorough understanding of the mechanical properties. In particular, the time dependent mechanical response of low-density polyolefin (LDPE) has not been fully elucidated. Here, utilizing state-of-the-art PeakForce quantitative nanomechanical mapping jointly with force volume and fast force volume, the elastic moduli of LDPE samples were assessed in a time-dependent fashion. Specificall",
+          "source_query_id": "Q_1_PRIORS_01",
+          "relevance_score": 0.0
+        },
+        {
+          "paper_id": "22054300",
+          "title": "Viscoelastic property mapping with contact resonance force microscopy.",
+          "year": null,
+          "authors": "Killgore, J P, Yablon, D G, Tsou, A H, Gannepalli, A",
+          "doi_or_arxiv": "10.1021/la203434w",
+          "abstract_snippet": "We demonstrate the accurate nanoscale mapping of near-surface loss and storage moduli on a polystyrene-polypropylene blend with contact resonance force microscopy (CR-FM). These viscoelastic properties are extracted from spatially resolved maps of the contact resonance frequency and quality factor of the AFM cantilever. We consider two methods of data acquisition: (i) discrete stepping between mapping points and (ii) continuous scanning. For point mapping and low-speed scanning, the values of the relative loss and storage modulus are in good agreement with the time-temperature superposition of",
+          "source_query_id": "Q_1_PRIORS_01",
+          "relevance_score": 0.0
+        },
+        {
+          "paper_id": "22331128",
+          "title": "Spatially resolved frequency-dependent elasticity measured with pulsed force microscopy and nanoindentation.",
+          "year": null,
+          "authors": "Sweers, Kim K M, van der Werf, Kees O, Bennink, Martin L, Subramaniam, Vinod",
+          "doi_or_arxiv": "10.1039/c2nr12066f",
+          "abstract_snippet": "Recently several atomic force microscopy (AFM)-based surface property mapping techniques like pulsed force microscopy (PFM), harmonic force microscopy or Peakforce QNM\u00ae have been introduced to measure the nano- and micro-mechanical properties of materials. These modes all work at different operating frequencies. However, complex materials are known to display viscoelastic behavior, a combination of solid and fluid-like responses, depending on the frequency at which the sample is probed. In this report, we show that the frequency-dependent mechanical behavior of complex materials, such as polym",
+          "source_query_id": "Q_1_PRIORS_01",
+          "relevance_score": 0.0
+        }
+      ]
+    },
+    {
+      "query": {
+        "query_id": "Q_1_PRIORS_02",
+        "stage": "1_polymer_priors",
+        "target_id": "GLOBAL",
+        "tool_name": "semantic_search_papers",
+        "arguments": {
+          "query": "AFM off-resonance tapping WaveMode PeakForce QNM force spectroscopy polymer blend segmentation",
+          "limit": 6
+        },
+        "scientific_rationale": "Retrieve WaveMode / off-resonance force-spectroscopy methodology and polymer segmentation literature."
+      },
+      "tool_called": "semantic_search_papers",
+      "status": "ok",
+      "papers": [
+        {
+          "paper_id": "23016150",
+          "title": "Repulsive bimodal atomic force microscopy on polymers.",
+          "year": null,
+          "authors": "Gigler, Alexander M, Dietz, Christian, Baumann, Maximilian, Martinez, Nicol\u00e1s F",
+          "doi_or_arxiv": "https://pubmed.ncbi.nlm.nih.gov/23016150/",
+          "abstract_snippet": "Bimodal atomic force microscopy can provide high-resolution images of polymers. In the bimodal operation mode, two eigenmodes of the cantilever are driven simultaneously. When examining polymers, an effective mechanical contact is often required between the tip and the sample to obtain compositional contrast, so particular emphasis was placed on the repulsive regime of dynamic force microscopy. We thus investigated bimodal imaging on a polystyrene-block-polybutadiene diblock copolymer surface and on polystyrene. The attractive operation regime was only stable when the amplitude of the second e",
+          "source_query_id": "Q_1_PRIORS_02",
+          "relevance_score": 0.0
+        },
+        {
+          "paper_id": "34647552",
+          "title": "Discrimination of adhesion and viscoelasticity from nanoscale maps of polymer surfaces using bimodal atomic force microscopy.",
+          "year": null,
+          "authors": "Rajabifar, Bahram, Bajaj, Anil, Reifenberger, Ronald, Proksch, Roger",
+          "doi_or_arxiv": "10.1039/d1nr03437e",
+          "abstract_snippet": "The simultaneous excitation and measurement of two eigenmodes in bimodal atomic force microscopy (AFM) during sub-micron scale surface imaging augments the number of observables at each pixel of the image compared to the normal tapping mode. However, a comprehensive connection between the bimodal AFM observables and the surface adhesive and viscoelastic properties of polymer samples remains elusive. To address this gap, we first propose an algorithm that systematically accommodates surface forces and linearly viscoelastic three-dimensional deformation computed via Attard's model into the bimod",
+          "source_query_id": "Q_1_PRIORS_02",
+          "relevance_score": 0.0
+        },
+        {
+          "paper_id": "24177059",
+          "title": "Cantilever energy effects on bimodal AFM: phase and amplitude contrast of multicomponent samples.",
+          "year": null,
+          "authors": "Chakraborty, Ishita, Yablon, Dalia G",
+          "doi_or_arxiv": "10.1088/0957-4484/24/47/475706",
+          "abstract_snippet": "Bimodal atomic force microscopy (AFM) is a recently developed technique of dynamic AFM where a higher eigenmode of the cantilever is simultaneously excited along with the fundamental eigenmode. The effects of different operating parameters while imaging an impact copolymer blend of polypropylene (PP) and ethylene-propylene (E-P) rubber in bimodal mode are explored through experiments and numerical simulations. The higher mode amplitude and phase contrasts between the two components of the sample reverse at different points as the free amplitude of the higher eigenmode is increased. Three diffe",
+          "source_query_id": "Q_1_PRIORS_02",
+          "relevance_score": 0.0
+        },
+        {
+          "paper_id": "1302.1829v1",
+          "title": "Polynomial force approximations and multifrequency atomic force microscopy",
+          "year": null,
+          "authors": "Daniel Platz, Daniel Forchheimer, Erik A. Tholen, David B. Haviland",
+          "doi_or_arxiv": "https://arxiv.org/abs/1302.1829",
+          "abstract_snippet": "We present polynomial force reconstruction from experimental intermodulation atomic force microscopy (ImAFM) data. We study the tip-surface force during a slow surface approach and compare the results with amplitude-dependence force spectroscopy. Based on polynomial force reconstruction we generate high-resolution surface property maps of polymer blend samples. The polynomial method is described as a special example of a more general approximataive force reconstruction, where the aim is to determine model parameters which best approximate the measured force spectrum. This approximative approac",
+          "source_query_id": "Q_1_PRIORS_02",
+          "relevance_score": 0.0
+        },
+        {
+          "paper_id": "18654349",
+          "title": "An atomic force microscope tip designed to measure time-varying nanomechanical forces.",
+          "year": null,
+          "authors": "Sahin, Ozgur, Magonov, Sergei, Su, Chanmin, Quate, Calvin F",
+          "doi_or_arxiv": "10.1038/nnano.2007.226",
+          "abstract_snippet": "Tapping-mode atomic force microscopy (AFM), in which the vibrating tip periodically approaches, interacts and retracts from the sample surface, is the most common AFM imaging method. The tip experiences attractive and repulsive forces that depend on the chemical and mechanical properties of the sample, yet conventional AFM tips are limited in their ability to resolve these time-varying forces. We have created a specially designed cantilever tip that allows these interaction forces to be measured with good (sub-microsecond) temporal resolution and material properties to be determined and mapped",
+          "source_query_id": "Q_1_PRIORS_02",
+          "relevance_score": 0.0
+        },
+        {
+          "paper_id": "20219283",
+          "title": "Multifrequency high-speed phase-modulation atomic force microscopy in liquids.",
+          "year": null,
+          "authors": "Li, Yan Jun, Takahashi, Kouhei, Kobayashi, Naritaka, Naitoh, Yoshitaka",
+          "doi_or_arxiv": "10.1016/j.ultramic.2010.02.014",
+          "abstract_snippet": "We have developed a new technique, called multifrequency high-speed phase-modulation atomic force microscopy (PM-AFM) in constant-amplitude (CA) mode based on the simultaneous excitation of the first two flexural modes of a cantilever. By performing a theoretical investigation, we have found that this technique enables the simultaneous imaging of the surface topography, energy dissipation and elasticity (nonlinear mapping) of materials. We experimentally demonstrated high-speed imaging at a scan speed of 5 frames/s for a polystyrene (PS) and polyisobutylene (PIB) polymer-blend thin-film surfac",
+          "source_query_id": "Q_1_PRIORS_02",
+          "relevance_score": 0.0
+        }
+      ]
+    },
+    {
+      "query": {
+        "query_id": "Q_2_PHASE_0",
+        "stage": "2_phase_attribution",
+        "target_id": "Phase_0",
+        "tool_name": "semantic_search_papers",
+        "arguments": {
+          "query": "AFM force spectroscopy soft semi-crystalline polymer elastic modulus 0.03 GPa adhesion 14.6 nN viscoelastic dissipation JKR",
+          "limit": 6
+        },
+        "scientific_rationale": "Match blindly segmented Phase 0 (E=0.031 GPa, F_adh=14.56 nN, Diss=3578.9 aJ, Tabor mu=27.33) against peer-reviewed AFM polymer literature."
+      },
+      "tool_called": "semantic_search_papers",
+      "status": "ok",
+      "papers": [
+        {
+          "paper_id": "16459598",
+          "title": "Using the adhesive interaction between atomic force microscopy tips and polymer surfaces to measure the elastic modulus of compliant samples.",
+          "year": null,
+          "authors": "Sun, Yujie, Akhremitchev, Boris, Walker, Gilbert C",
+          "doi_or_arxiv": "https://pubmed.ncbi.nlm.nih.gov/16459598/",
+          "abstract_snippet": "An atomic force microscope (AFM) method for measuring surface elasticity based on the adhesive interactions between an AFM tip and sample surfaces is introduced. The method is particularly useful when there is a large adhesion between the tip and soft samples, when the indentation method would be less accurate. For thin and soft samples, this method will have much less interference from the substrate than is found using the indentation method because there is only passive indentation induced by tip-sample adhesion; in contrast, a large indentation with a sharp tip in the sample may break its s",
+          "source_query_id": "Q_2_PHASE_0",
+          "relevance_score": 0.0
+        },
+        {
+          "paper_id": "23113608",
+          "title": "Quantitative mapping of the elastic modulus of soft materials with HarmoniX and PeakForce QNM AFM modes.",
+          "year": null,
+          "authors": "Dokukin, Maxim E, Sokolov, Igor",
+          "doi_or_arxiv": "10.1021/la302706b",
+          "abstract_snippet": "The modulus of elasticity of soft materials on the nanoscale is of interest when studying thin films, nanocomposites, and biomaterials. Two novel modes of atomic force microscopy (AFM) have been introduced recently: HarmoniX and PeakForce QNM. Both modes produce distribution maps of the elastic modulus over the sample surface. Here we investigate the question of how quantitative these maps are when studying soft materials. Three different polymers with a macroscopic Young's modulus of 0.6-0.7 GPa (polyurethanes) and 2.7 GPa (polystyrene) are analyzed using these new modes. The moduli obtained ",
+          "source_query_id": "Q_2_PHASE_0",
+          "relevance_score": 0.0
+        },
+        {
+          "paper_id": "39515821",
+          "title": "Atomic Force Microscopy Analysis of Velocity Dependent Adhesive Viscoelastic Contact.",
+          "year": null,
+          "authors": "Onozuka, Nobuhito, Nakajima, Ken",
+          "doi_or_arxiv": "10.1021/acs.langmuir.4c03370",
+          "abstract_snippet": "Adhesive contact phenomena play a crucial role in various scientific and engineering fields. However, considering viscoelasticity, which is essential for understanding practical applications involving soft materials like polymers, makes analysis challenging. Traditional elastic contact models such as the Johnson-Kendall-Roberts and Maugis-Dugdale models often fail to account for viscoelastic behavior. In this study, rate-dependent viscoelastic adhesive contacts were analyzed using atomic force microscopy force-distance curve measurements, comparing the elastic models with the viscoelastic mode",
+          "source_query_id": "Q_2_PHASE_0",
+          "relevance_score": 0.0
+        },
+        {
+          "paper_id": "18067395",
+          "title": "Robust strategies for automated AFM force curve analysis-II: adhesion-influenced indentation of soft, elastic materials.",
+          "year": null,
+          "authors": "Lin, David C, Dimitriadis, Emilios K, Horkay, Ferenc",
+          "doi_or_arxiv": "https://pubmed.ncbi.nlm.nih.gov/18067395/",
+          "abstract_snippet": "In the first of this two-part discourse on the extraction of elastic properties from atomic force microscopy (AFM) data, a scheme for automating the analysis of force-distance curves was introduced and experimentally validated for the Hertzian (i.e., linearly elastic and noninteractive probe-sample pairs) indentation of soft, inhomogeneous materials. In the presence of probe-sample adhesive interactions, which are common especially during retraction of the rigid tip from soft materials, the Hertzian models are no longer adequate. A number of theories (e.g., Johnson-Kendall-Roberts and Derjagui",
+          "source_query_id": "Q_2_PHASE_0",
+          "relevance_score": 0.0
+        },
+        {
+          "paper_id": "16455101",
+          "title": "A comparison of JKR-based methods to analyze quasi-static and dynamic indentation force curves.",
+          "year": null,
+          "authors": "Ebenstein, Donna M, Wahl, Kathryn J",
+          "doi_or_arxiv": "https://pubmed.ncbi.nlm.nih.gov/16455101/",
+          "abstract_snippet": "The Johnson-Kendall-Roberts (JKR) theory of elastic contact, extended to take viscoelastic effects into account, is used to evaluate work of adhesion and modulus of elastomeric films. In this paper, we present a comparison of five approaches to analyze quasi-static and dynamic JKR force curve data obtained using instrumented indentation. The load-displacement experiments were performed using a 200-microm radius borosilicate glass sphere against poly(dimethyl siloxane) (PDMS). By applying a small oscillation to the tip during indentation, dynamic stiffness vs load data were also obtained for fr",
+          "source_query_id": "Q_2_PHASE_0",
+          "relevance_score": 0.0
+        },
+        {
+          "paper_id": "17655336",
+          "title": "Deformation and adhesion of elastomer poly(dimethylsiloxane) colloidal AFM probes.",
+          "year": null,
+          "authors": "Buzio, Renato, Bosca, Alessandro, Krol, Silke, Marchetto, Diego",
+          "doi_or_arxiv": "https://pubmed.ncbi.nlm.nih.gov/17655336/",
+          "abstract_snippet": "We report on the synthesis and characterization of elastomer colloidal AFM probes. Poly(dimethylsiloxane) microparticles, obtained by water emulsification and cross-linking of viscous prepolymers, are glued to AFM cantilevers and used for contact mechanics investigations on smooth substrates: in detail cyclic loading-unloading experiments are carried on ion-sputtered mica, the deformation rate and dwell time being separately controlled. We analyze load-penetration curves and pull-off forces with models due respectively to Zener; Maugis and Barquins; and Greenwood and Johnson and account for bu",
+          "source_query_id": "Q_2_PHASE_0",
+          "relevance_score": 0.0
+        }
+      ]
+    },
+    {
+      "query": {
+        "query_id": "Q_2_PHASE_1",
+        "stage": "2_phase_attribution",
+        "target_id": "Phase_1",
+        "tool_name": "semantic_search_papers",
+        "arguments": {
+          "query": "AFM force spectroscopy stiff glassy polymer elastic modulus 6.17 GPa adhesion 17.9 nN viscoelastic dissipation Maugis-Dugdale Transition",
+          "limit": 6
+        },
+        "scientific_rationale": "Match blindly segmented Phase 1 (E=6.167 GPa, F_adh=17.94 nN, Diss=3712.0 aJ, Tabor mu=0.93) against peer-reviewed AFM polymer literature."
+      },
+      "tool_called": "semantic_search_papers",
+      "status": "ok",
+      "papers": [
+        {
+          "paper_id": "16300781",
+          "title": "Probing the viscoelastic response of glassy polymer films using atomic force microscopy.",
+          "year": null,
+          "authors": "Yang, Guanwen, Rao, Nanxia, Yin, Zejie, Zhu, Da-Ming",
+          "doi_or_arxiv": "https://pubmed.ncbi.nlm.nih.gov/16300781/",
+          "abstract_snippet": "The mechanical properties of glassy films and glass surfaces have been studied using an atomic force microscope (AFM) through various imaging modes and measuring methods. In this paper, we discuss the viscoelastic response of a glassy surface probed using an AFM. We analyzed the force-distance curves measured on a glassy film or a glassy surface at temperatures near the glass transition temperature, Tg, using a Burgers model. We found that the material's characteristics of reversible anelastic response and viscous creep can be extracted from a force-distance curve. Anelastic response shifts th",
+          "source_query_id": "Q_2_PHASE_1",
+          "relevance_score": 0.0
+        },
+        {
+          "paper_id": "24512573",
+          "title": "Probing of polymer surfaces in the viscoelastic regime.",
+          "year": null,
+          "authors": "Chyasnavichyus, Marius, Young, Seth L, Tsukruk, Vladimir V",
+          "doi_or_arxiv": "10.1021/la404925h",
+          "abstract_snippet": "In this Feature Article, we discussed the experimental and modeling methods and analyzed the limitations of the surface probing of nanomechanical properties of polymeric and biological materials in static and dynamic regimes with atomic force microscopy (AFM), which are widely utilized currently. To facilitate such measurements with minimized ambiguities, in this study we present a combined method to evaluate the viscoelastic properties of compliant polymeric materials. We collected force-distance data in the static regime for a benchmark polymer material (poly(n-butyl methacrylate)) with an e",
+          "source_query_id": "Q_2_PHASE_1",
+          "relevance_score": 0.0
+        },
+        {
+          "paper_id": "39515821",
+          "title": "Atomic Force Microscopy Analysis of Velocity Dependent Adhesive Viscoelastic Contact.",
+          "year": null,
+          "authors": "Onozuka, Nobuhito, Nakajima, Ken",
+          "doi_or_arxiv": "10.1021/acs.langmuir.4c03370",
+          "abstract_snippet": "Adhesive contact phenomena play a crucial role in various scientific and engineering fields. However, considering viscoelasticity, which is essential for understanding practical applications involving soft materials like polymers, makes analysis challenging. Traditional elastic contact models such as the Johnson-Kendall-Roberts and Maugis-Dugdale models often fail to account for viscoelastic behavior. In this study, rate-dependent viscoelastic adhesive contacts were analyzed using atomic force microscopy force-distance curve measurements, comparing the elastic models with the viscoelastic mode",
+          "source_query_id": "Q_2_PHASE_1",
+          "relevance_score": 0.0
+        },
+        {
+          "paper_id": "29318399",
+          "title": "Studying the Adhesion Force and Glass Transition of Thin Polystyrene Films by Atomic Force Microscopy.",
+          "year": null,
+          "authors": "Kang, Hua, Qian, Xiaoqin, Guan, Li, Zhang, Meining",
+          "doi_or_arxiv": "10.1186/s11671-017-2426-9",
+          "abstract_snippet": "The relaxation behaviors of thin polymer films show a strong dependence on temperature and film thickness. Direct quantitative detection of the relaxation behaviors of thin polymer films at nanometer scale by traditional instruments is however challenging. In this study, we employed atomic force microscopy (AFM)-based force-distance curve to study the relaxation dynamics and the film thickness dependence of glass transition temperature (T g ) for normal thin polystyrene (PS) films supported on silicon substrate. The adhesion force (Fad) between AFM tip and normal thin PS film surfaces was quan",
+          "source_query_id": "Q_2_PHASE_1",
+          "relevance_score": 0.0
+        },
+        {
+          "paper_id": "14525193",
+          "title": "Creeping friction dynamics and molecular dissipation mechanisms in glassy polymers.",
+          "year": null,
+          "authors": "Sills, Scott, Overney, Ren\u00e9 M",
+          "doi_or_arxiv": "https://pubmed.ncbi.nlm.nih.gov/14525193/",
+          "abstract_snippet": "The dissipation mechanism of nanoscale kinetic friction between an atomic force microscopy tip and a surface of amorphous glassy polystyrene has been studied as a function of two parameters: the scanning velocity and the temperature. Superposition of the friction results using the method of reduced variables revealed the dissipative behavior as an activated relaxation process with a potential barrier height of 7.0 kcal/mol, corresponding to the hindered rotation of phenyl groups around the C-C bond with the backbone. The velocity relationship with friction F(v) was found to satisfy simple fluc",
+          "source_query_id": "Q_2_PHASE_1",
+          "relevance_score": 0.0
+        },
+        {
+          "paper_id": "17655336",
+          "title": "Deformation and adhesion of elastomer poly(dimethylsiloxane) colloidal AFM probes.",
+          "year": null,
+          "authors": "Buzio, Renato, Bosca, Alessandro, Krol, Silke, Marchetto, Diego",
+          "doi_or_arxiv": "https://pubmed.ncbi.nlm.nih.gov/17655336/",
+          "abstract_snippet": "We report on the synthesis and characterization of elastomer colloidal AFM probes. Poly(dimethylsiloxane) microparticles, obtained by water emulsification and cross-linking of viscous prepolymers, are glued to AFM cantilevers and used for contact mechanics investigations on smooth substrates: in detail cyclic loading-unloading experiments are carried on ion-sputtered mica, the deformation rate and dwell time being separately controlled. We analyze load-penetration curves and pull-off forces with models due respectively to Zener; Maugis and Barquins; and Greenwood and Johnson and account for bu",
+          "source_query_id": "Q_2_PHASE_1",
+          "relevance_score": 0.0
+        }
+      ]
+    },
+    {
+      "query": {
+        "query_id": "Q_3_TABOR_01",
+        "stage": "3_tabor_mechanics_audit",
+        "target_id": "AUDIT_GLOBAL",
+        "tool_name": "semantic_search_papers",
+        "arguments": {
+          "query": "AFM contact mechanics DMT JKR Maugis Dugdale Tabor parameter polymer adhesion modulus error",
+          "limit": 6
+        },
+        "scientific_rationale": "Audit DMT vs JKR applicability using the dimensionless Tabor parameter mu_T."
+      },
+      "tool_called": "semantic_search_papers",
+      "status": "ok",
+      "papers": [
+        {
+          "paper_id": "11401361",
+          "title": "General Equations Describing Elastic Indentation Depth and Normal Contact Stiffness versus Load.",
+          "year": null,
+          "authors": "Pi\u00e9trement, O., Troyon, M.",
+          "doi_or_arxiv": "https://pubmed.ncbi.nlm.nih.gov/11401361/",
+          "abstract_snippet": "Continuum mechanics models describing the contact between two adhesive elastic spheres, such as the JKR and DMT models, provide a relationship between the elastic indentation depth and the normal load, but the general intermediate case between these two limiting cases requires a more complex analysis. The Maugis-Dugdale theory gives analytical solutions, but they are difficult to use when comparing to experimental data such as those obtained by scanning force microscopy. In this paper we propose a generalized equation between elastic indentation depth and load that approximates Maugis' solutio",
+          "source_query_id": "Q_3_TABOR_01",
+          "relevance_score": 0.0
+        },
+        {
+          "paper_id": "18067395",
+          "title": "Robust strategies for automated AFM force curve analysis-II: adhesion-influenced indentation of soft, elastic materials.",
+          "year": null,
+          "authors": "Lin, David C, Dimitriadis, Emilios K, Horkay, Ferenc",
+          "doi_or_arxiv": "https://pubmed.ncbi.nlm.nih.gov/18067395/",
+          "abstract_snippet": "In the first of this two-part discourse on the extraction of elastic properties from atomic force microscopy (AFM) data, a scheme for automating the analysis of force-distance curves was introduced and experimentally validated for the Hertzian (i.e., linearly elastic and noninteractive probe-sample pairs) indentation of soft, inhomogeneous materials. In the presence of probe-sample adhesive interactions, which are common especially during retraction of the rigid tip from soft materials, the Hertzian models are no longer adequate. A number of theories (e.g., Johnson-Kendall-Roberts and Derjagui",
+          "source_query_id": "Q_3_TABOR_01",
+          "relevance_score": 0.0
+        },
+        {
+          "paper_id": "17335843",
+          "title": "Using the Dugdale approximation to match a specific interaction in the adhesive contact of elastic objects.",
+          "year": null,
+          "authors": "Zheng, Zhijun, Yu, Jilin",
+          "doi_or_arxiv": "https://pubmed.ncbi.nlm.nih.gov/17335843/",
+          "abstract_snippet": "In the Maugis-Dugdale model of the adhesive contact of elastic spheres, the step cohesive stress sigma(0) is arbitrarily chosen to be the theoretical stress sigma(th) to match that of the Lennard-Jones potential. An alternative and more reasonable model is proposed in this paper. The Maugis model is first extended to that of arbitrary axisymmetric elastic objects with an arbitrary surface adhesive interaction and then applied to the case of a power-law shape function and a step cohesive stress. A continuous transition is found in the extended Maugis-Dugdale model for an arbitrary shape index n",
+          "source_query_id": "Q_3_TABOR_01",
+          "relevance_score": 0.0
+        },
+        {
+          "paper_id": "1701.04300v1",
+          "title": "On the use of DMT approximations in adhesive contacts, with remarks on random rough contacts",
+          "year": null,
+          "authors": "Michele Ciavarella",
+          "doi_or_arxiv": "https://arxiv.org/abs/1701.04300",
+          "abstract_snippet": "The contact between rough surfaces with adhesion is an extremely difficult problem, and the approximation of the DMT theory (to neglect deformations due to attractive forces), originally developed for spherical contact of very small radius, are receiving some new interest. The DMT approximation leads to extremely large overestimate of the adhesive forces in the case of spherical contact, except at pull-off. For cylindrical contact, the opposite trend is found for larger contact areas. These findings suggest some caution in solving rough contacts with DMT models, unless the Tabor parameter is r",
+          "source_query_id": "Q_3_TABOR_01",
+          "relevance_score": 0.0
+        },
+        {
+          "paper_id": "15571702",
+          "title": "Adhesive transition from noncontacting to contacting elastic spheres: extension of the Maugis-Dugdale model.",
+          "year": null,
+          "authors": "Shi, Xi, Polycarpou, Andreas A",
+          "doi_or_arxiv": "https://pubmed.ncbi.nlm.nih.gov/15571702/",
+          "abstract_snippet": "In this paper, an adhesion model for spherical noncontact is proposed based on the Maugis-Dugdale (MD) adhesive contact model. The proposed noncontact model is combined with the MD contact model, thus providing a full range adhesion model with analytical transition from noncontacting to contacting asperity geometry. The proposed model is favorably compared with the full range improved DMT model for low surface energy values. The transition process from noncontact to contact and the adhesion instability that occurs during this transition are also investigated. It is found that jump-off points a",
+          "source_query_id": "Q_3_TABOR_01",
+          "relevance_score": 0.0
+        },
+        {
+          "paper_id": "39515821",
+          "title": "Atomic Force Microscopy Analysis of Velocity Dependent Adhesive Viscoelastic Contact.",
+          "year": null,
+          "authors": "Onozuka, Nobuhito, Nakajima, Ken",
+          "doi_or_arxiv": "10.1021/acs.langmuir.4c03370",
+          "abstract_snippet": "Adhesive contact phenomena play a crucial role in various scientific and engineering fields. However, considering viscoelasticity, which is essential for understanding practical applications involving soft materials like polymers, makes analysis challenging. Traditional elastic contact models such as the Johnson-Kendall-Roberts and Maugis-Dugdale models often fail to account for viscoelastic behavior. In this study, rate-dependent viscoelastic adhesive contacts were analyzed using atomic force microscopy force-distance curve measurements, comparing the elastic models with the viscoelastic mode",
+          "source_query_id": "Q_3_TABOR_01",
+          "relevance_score": 0.0
+        }
+      ]
+    },
+    {
+      "query": {
+        "query_id": "Q_3_TABOR_02",
+        "stage": "3_tabor_mechanics_audit",
+        "target_id": "AUDIT_GLOBAL",
+        "tool_name": "semantic_search_papers",
+        "arguments": {
+          "query": "AFM force spectroscopy polymer viscoelastic rate dependence tip contamination artifact thin film substrate effect",
+          "limit": 6
+        },
+        "scientific_rationale": "Identify experimental nanomechanical artifacts (tip contamination, viscoelastic frequency shift, substrate stiffening)."
+      },
+      "tool_called": "semantic_search_papers",
+      "status": "ok",
+      "papers": [
+        {
+          "paper_id": "16300781",
+          "title": "Probing the viscoelastic response of glassy polymer films using atomic force microscopy.",
+          "year": null,
+          "authors": "Yang, Guanwen, Rao, Nanxia, Yin, Zejie, Zhu, Da-Ming",
+          "doi_or_arxiv": "https://pubmed.ncbi.nlm.nih.gov/16300781/",
+          "abstract_snippet": "The mechanical properties of glassy films and glass surfaces have been studied using an atomic force microscope (AFM) through various imaging modes and measuring methods. In this paper, we discuss the viscoelastic response of a glassy surface probed using an AFM. We analyzed the force-distance curves measured on a glassy film or a glassy surface at temperatures near the glass transition temperature, Tg, using a Burgers model. We found that the material's characteristics of reversible anelastic response and viscous creep can be extracted from a force-distance curve. Anelastic response shifts th",
+          "source_query_id": "Q_3_TABOR_02",
+          "relevance_score": 0.0
+        },
+        {
+          "paper_id": "16142950",
+          "title": "Viscoelastic response of poly(dimethylsiloxane) in the adhesive interaction with AFM tips.",
+          "year": null,
+          "authors": "Sun, Yujie, Walker, Gilbert C",
+          "doi_or_arxiv": "https://pubmed.ncbi.nlm.nih.gov/16142950/",
+          "abstract_snippet": "As follow-up to a previous study,(1) the viscoelastic response of cross-linked poly(dimethylsiloxane) (PDMS) in the adhesive interaction with AFM tips is reported. The indentation of the AFM tip into the polymer caused by adhesion is monotonically dependent on the loading speed. During the unloading process, the adherence force between the AFM tip and the polymer has a turning point at a specific unloading speed. It is found that the viscoelastic relaxation processes in the bulk polymer, which may have more than one component, cause the monotonic rate dependence of the adhesion-induced indenta",
+          "source_query_id": "Q_3_TABOR_02",
+          "relevance_score": 0.0
+        },
+        {
+          "paper_id": "33014681",
+          "title": "On the frequency dependence of viscoelastic material characterization with intermittent-contact dynamic atomic force microscopy: avoiding mischaracterization across large frequency ranges.",
+          "year": null,
+          "authors": "L\u00f3pez-Guerra, Enrique A, Solares, Santiago D",
+          "doi_or_arxiv": "10.3762/bjnano.11.125",
+          "abstract_snippet": "Atomic force microscopy (AFM) is a widely use technique to acquire topographical, mechanical, or electromagnetic properties of surfaces, as well as to induce surface modifications at the micrometer and nanometer scale. Viscoelastic materials, examples of which include many polymers and biological materials, are an important class of systems, the mechanical response of which depends on the rate of application of the stresses imparted by the AFM tip. The mechanical response of these materials thus depends strongly on the frequency at which the characterization is performed, so much so that impor",
+          "source_query_id": "Q_3_TABOR_02",
+          "relevance_score": 0.0
+        },
+        {
+          "paper_id": "1711.09024v2",
+          "title": "On modeling and measuring viscoelasticity with dynamic Atomic Force Microscopy",
+          "year": null,
+          "authors": "Per-Anders Thor'en, Riccardo Borgani, Daniel Forchheimer, Illia Dobryden",
+          "doi_or_arxiv": "10.1103/PhysRevApplied.10.024017",
+          "abstract_snippet": "The interaction between a rapidly oscillating atomic force microscope tip and a soft material surface is described using both elastic and viscous forces with a moving surface model. We derive the simplest form of this model, motivating it as a way to capture the impact dynamics of the tip and sample with an interaction consisting of two components: interfacial or surface force, and bulk or volumetric force. Analytic solutions to the piece-wise linear model identify characteristic time constants, providing a physical explanation of the hysteresis observed in the measured dynamic force quadratur",
+          "source_query_id": "Q_3_TABOR_02",
+          "relevance_score": 0.0
+        },
+        {
+          "paper_id": "26479475",
+          "title": "Probing viscoelastic response of soft material surfaces at the nanoscale.",
+          "year": null,
+          "authors": "Haviland, David B, van Eysden, Cornelius Anthony, Forchheimer, Daniel, Platz, Daniel",
+          "doi_or_arxiv": "10.1039/c5sm02154e",
+          "abstract_snippet": "We study the interaction between an AFM tip and a soft viscoelastic surface. Using a multifrequency method we measure the amplitude-dependence of the cantilever dynamic force quadratures, which clearly show the effect of finite relaxation time of the viscoelastic surface. A model is introduced which treats the tip and surface as a two-body dynamic problem with a nonlinear interaction depending on their separation. We find good agreement between simulations of this model and experimental data on polymer blend samples for a variety of materials and measurement conditions.",
+          "source_query_id": "Q_3_TABOR_02",
+          "relevance_score": 0.0
+        },
+        {
+          "paper_id": "19674843",
+          "title": "Indentation modulus and hardness of viscoelastic thin films by atomic force microscopy: A case study.",
+          "year": null,
+          "authors": "Passeri, D, Bettucci, A, Biagioni, A, Rossi, M",
+          "doi_or_arxiv": "10.1016/j.ultramic.2009.07.008",
+          "abstract_snippet": "We propose a nanoindentation technique based on atomic force microscopy (AFM) that allows one to deduce both indentation modulus and hardness of viscoelastic materials from the force versus penetration depth dependence, obtained by recording the AFM cantilever deflection as a function of the sample vertical displacement when the tip is pressed against (loading phase) and then removed from (unloading phase) the surface of the sample. Reliable quantitative measurements of both indentation modulus and hardness of the investigated sample are obtained by calibrating the technique through a set of d",
+          "source_query_id": "Q_3_TABOR_02",
+          "relevance_score": 0.0
+        }
+      ]
+    },
+    {
+      "query": {
+        "query_id": "Q_SIMILAR_EXPANSION",
+        "stage": "1_polymer_priors",
+        "target_id": "GLOBAL",
+        "tool_name": "find_similar_papers",
+        "arguments": {
+          "paper_id": "34647552",
+          "limit": 4
+        },
+        "scientific_rationale": "Expand top polymer nanomechanics anchor via citation/semantic neighbors."
+      },
+      "tool_called": "find_similar_papers",
+      "status": "ok",
+      "papers": [
+        {
+          "paper_id": "31386741",
+          "title": "Fast, quantitative and high resolution mapping of viscoelastic properties with bimodal AFM.",
+          "year": null,
+          "authors": "Benaglia, Simone, Amo, Carlos A, Garcia, Ricardo",
+          "doi_or_arxiv": "10.1039/c9nr04396a",
+          "abstract_snippet": "Quantitative mapping of viscoelastic properties of soft matter with a nanoscale spatial resolution is an active and relevant research topic in atomic force microscopy (AFM) and nanoscale science characterization. The AFM has demonstrated its accuracy to measure the energy dissipated on a sample surface with an atomic-scale resolution. However, the transformation of energy dissipation values associated with viscoelastic interactions to a material property remains very challenging. A key issue is to establish the relationship between the AFM observables and some material properties such as visco",
+          "source_query_id": "Q_SIMILAR_EXPANSION",
+          "relevance_score": 0.0
+        },
+        {
+          "paper_id": "39258835",
+          "title": "Enhancing nanoscale viscoelasticity characterization in bimodal atomic force microscopy.",
+          "year": null,
+          "authors": "Adam, Casey Erin, Piacenti, Alba Rosa, Waters, Sarah L, Contera, Sonia",
+          "doi_or_arxiv": "10.1039/d4sm00671b",
+          "abstract_snippet": "Polymeric, soft, and biological materials exhibit viscoelasticity, which is a time dependent mechanical response to deformation. Material viscoelasticity emerges from the movement of a material's constituent molecules at the nano- and microscale in response to applied deformation. Therefore, viscoelastic properties depend on the speed at which a material is deformed. Recent technological advances, especially in atomic force microscopy (AFM), have provided tools to measure and map material viscoelasticity with nanoscale resolution. However, to obtain additional information about the viscoelasti",
+          "source_query_id": "Q_SIMILAR_EXPANSION",
+          "relevance_score": 0.0
+        },
+        {
+          "paper_id": "23016150",
+          "title": "Repulsive bimodal atomic force microscopy on polymers.",
+          "year": null,
+          "authors": "Gigler, Alexander M, Dietz, Christian, Baumann, Maximilian, Martinez, Nicol\u00e1s F",
+          "doi_or_arxiv": "https://pubmed.ncbi.nlm.nih.gov/23016150/",
+          "abstract_snippet": "Bimodal atomic force microscopy can provide high-resolution images of polymers. In the bimodal operation mode, two eigenmodes of the cantilever are driven simultaneously. When examining polymers, an effective mechanical contact is often required between the tip and the sample to obtain compositional contrast, so particular emphasis was placed on the repulsive regime of dynamic force microscopy. We thus investigated bimodal imaging on a polystyrene-block-polybutadiene diblock copolymer surface and on polystyrene. The attractive operation regime was only stable when the amplitude of the second e",
+          "source_query_id": "Q_SIMILAR_EXPANSION",
+          "relevance_score": 0.0
+        },
+        {
+          "paper_id": "25383277",
+          "title": "Probing viscoelastic surfaces with bimodal tapping-mode atomic force microscopy: Underlying physics and observables for a standard linear solid model.",
+          "year": null,
+          "authors": "Solares, Santiago D",
+          "doi_or_arxiv": "10.3762/bjnano.5.176",
+          "abstract_snippet": "This paper presents computational simulations of single-mode and bimodal atomic force microscopy (AFM) with particular focus on the viscoelastic interactions occurring during tip-sample impact. The surface is modeled by using a standard linear solid model, which is the simplest system that can reproduce creep compliance and stress relaxation, which are fundamental behaviors exhibited by viscoelastic surfaces. The relaxation of the surface in combination with the complexities of bimodal tip-sample impacts gives rise to unique dynamic behaviors that have important consequences with regards to th",
+          "source_query_id": "Q_SIMILAR_EXPANSION",
+          "relevance_score": 0.0
+        }
+      ]
+    }
+  ],
+  "bibtex": "{\n  \"format\": \"bibtex\",\n  \"paper_count\": 8,\n  \"requested_count\": 8,\n  \"not_found\": 0,\n  \"bibtex\": \"@article{rajabifar2021discrimination,\\n  title = {Discrimination of adhesion and viscoelasticity from nanoscale maps of polymer surfaces using bimodal atomic force microscopy.},\\n  author = {Rajabifar, Bahram and Bajaj, Anil and Reifenberger, Ronald and Proksch, Roger and Raman, Arvind},\\n  year = {2021},\\n  journal = {Nanoscale. 2021;13(41):17428-17441},\\n  doi = {10.1039/d1nr03437e}\\n}\\n\\n@article{tan2019different,\\n  title = {Different directional energy dissipation of heterogeneous polymers in bimodal atomic force microscopy.},\\n  author = {Tan, Xinfeng and Guo, Dan and Luo, Jianbin},\\n  year = {2019},\\n  journal = {RSC advances. 2019;9(47):27464-27474},\\n  doi = {10.1039/c9ra03995c}\\n}\\n\\n@article{gigler2012repulsive,\\n  title = {Repulsive bimodal atomic force microscopy on polymers.},\\n  author = {Gigler, Alexander M and Dietz, Christian and Baumann, Maximilian and Martinez, Nicol\\u00e1s F and Garc\\u00eda, Ricardo and Stark, Robert W},\\n  year = {2012},\\n  journal = {Beilstein journal of nanotechnology. 2012;3:456-63}\\n}\\n\\n@article{sun2004using,\\n  title = {Using the adhesive interaction between atomic force microscopy tips and polymer surfaces to measure the elastic modulus of compliant samples.},\\n  author = {Sun, Yujie and Akhremitchev, Boris and Walker, Gilbert C},\\n  year = {2004},\\n  journal = {Langmuir : the ACS journal of surfaces and colloids. 2004;20(14):5837-45}\\n}\\n\\n@article{dokukin2012quantitative,\\n  title = {Quantitative mapping of the elastic modulus of soft materials with HarmoniX and PeakForce QNM AFM modes.},\\n  author = {Dokukin, Maxim E and Sokolov, Igor},\\n  year = {2012},\\n  journal = {Langmuir : the ACS journal of surfaces and colloids. 2012;28(46):16060-71},\\n  doi = {10.1021/la302706b}\\n}\\n\\n@article{yang2005probing,\\n  title = {Probing the viscoelastic response of glassy polymer films using atomic force microscopy.},\\n  author = {Yang, Guanwen and Rao, Nanxia and Yin, Zejie and Zhu, Da-Ming},\\n  year = {2005},\\n  journal = {Journal of colloid and interface science. 2006;297(1):104-11}\\n}\\n\\n@article{chyasnavichyus2014probing,\\n  title = {Probing of polymer surfaces in the viscoelastic regime.},\\n  author = {Chyasnavichyus, Marius and Young, Seth L and Tsukruk, Vladimir V},\\n  year = {2014},\\n  journal = {Langmuir : the ACS journal of surfaces and colloids. 2014;30(35):10566-82},\\n  doi = {10.1021/la404925h}\\n}\\n\\n@article{pietrement2000general,\\n  title = {General Equations Describing Elastic Indentation Depth and Normal Contact Stiffness versus Load.},\\n  author = {Pi\\u00e9trement, O. and Troyon, M.},\\n  year = {2000},\\n  journal = {Journal of colloid and interface science. 2000;226(1):166-171}\\n}\",\n  \"entries\": [\n    {\n      \"id\": \"34647552\",\n      \"bibtex\": \"@article{rajabifar2021discrimination,\\n  title = {Discrimination of adhesion and viscoelasticity from nanoscale maps of polymer surfaces using bimodal atomic force microscopy.},\\n  author = {Rajabifar, Bahram and Bajaj, Anil and Reifenberger, Ronald and Proksch, Roger and Raman, Arvind},\\n  year = {2021},\\n  journal = {Nanoscale. 2021;13(41):17428-17441},\\n  doi = {10.1039/d1nr03437e}\\n}\",\n      \"source\": \"cache\"\n    },\n    {\n      \"id\": \"35529235\",\n      \"bibtex\": \"@article{tan2019different,\\n  title = {Different directional energy dissipation of heterogeneous polymers in bimodal atomic force microscopy.},\\n  author = {Tan, Xinfeng and Guo, Dan and Luo, Jianbin},\\n  year = {2019},\\n  journal = {RSC advances. 2019;9(47):27464-27474},\\n  doi = {10.1039/c9ra03995c}\\n}\",\n      \"source\": \"cache\"\n    },\n    {\n      \"id\": \"23016150\",\n      \"bibtex\": \"@article{gigler2012repulsive,\\n  title = {Repulsive bimodal atomic force microscopy on polymers.},\\n  author = {Gigler, Alexander M and Dietz, Christian and Baumann, Maximilian and Martinez, Nicol\\u00e1s F and Garc\\u00eda, Ricardo and Stark, Robert W},\\n  year = {2012},\\n  journal = {Beilstein journal of nanotechnology. 2012;3:456-63}\\n}\",\n      \"source\": \"cache\"\n    },\n    {\n      \"id\": \"16459598\",\n      \"bibtex\": \"@article{sun2004using,\\n  title = {Using the adhesive interaction between atomic force microscopy tips and polymer surfaces to measure the elastic modulus of compliant samples.},\\n  author = {Sun, Yujie and Akhremitchev, Boris and Walker, Gilbert C},\\n  year = {2004},\\n  journal = {Langmuir : the ACS journal of surfaces and colloids. 2004;20(14):5837-45}\\n}\",\n      \"source\": \"cache\"\n    },\n    {\n      \"id\": \"23113608\",\n      \"bibtex\": \"@article{dokukin2012quantitative,\\n  title = {Quantitative mapping of the elastic modulus of soft materials with HarmoniX and PeakForce QNM AFM modes.},\\n  author = {Dokukin, Maxim E and Sokolov, Igor},\\n  year = {2012},\\n  journal = {Langmuir : the ACS journal of surfaces and colloids. 2012;28(46):16060-71},\\n  doi = {10.1021/la302706b}\\n}\",\n      \"source\": \"cache\"\n    },\n    {\n      \"id\": \"16300781\",\n      \"bibtex\": \"@article{yang2005probing,\\n  title = {Probing the viscoelastic response of glassy polymer films using atomic force microscopy.},\\n  author = {Yang, Guanwen and Rao, Nanxia and Yin, Zejie and Zhu, Da-Ming},\\n  year = {2005},\\n  journal = {Journal of colloid and interface science. 2006;297(1):104-11}\\n}\",\n      \"source\": \"cache\"\n    },\n    {\n      \"id\": \"24512573\",\n      \"bibtex\": \"@article{chyasnavichyus2014probing,\\n  title = {Probing of polymer surfaces in the viscoelastic regime.},\\n  author = {Chyasnavichyus, Marius and Young, Seth L and Tsukruk, Vladimir V},\\n  year = {2014},\\n  journal = {Langmuir : the ACS journal of surfaces and colloids. 2014;30(35):10566-82},\\n  doi = {10.1021/la404925h}\\n}\",\n      \"source\": \"cache\"\n    },\n    {\n      \"id\": \"11401361\",\n      \"bibtex\": \"@article{pietrement2000general,\\n  title = {General Equations Describing Elastic Indentation Depth and Normal Contact Stiffness versus Load.},\\n  author = {Pi\\u00e9trement, O. and Troyon, M.},\\n  year = {2000},\\n  journal = {Journal of colloid and interface science. 2000;226(1):166-171}\\n}\",\n      \"source\": \"cache\"\n    }\n  ],\n  \"warnings\": [],\n  \"_meta\": {\n    \"request_id\": \"49cb60f0cf82420b82d7534118a1f9e9\",\n    \"tool\": \"export_papers_bibtex\",\n    \"duration_ms\": 45,\n    \"server_version\": \"0.12.6\",\n    \"db_duration_ms\": 44\n  }\n}"
+}

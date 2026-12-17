@@ -1,0 +1,149 @@
+{
+  "primary_dataset": "fast_WNMA_self_adjust_air_PS-LDPE_106.0deg_2026-02-23_12-57-24.nhf",
+  "droplet_dataset": "fast_WNMA_self_adjust_air_PS-LDPE_106.0deg_2026-02-23_09-00-56.nhf",
+  "paradigm_1_harmonic": {
+    "k": 1,
+    "silhouette": 0.0,
+    "ari_vs_forceseg": 0.0
+  },
+  "paradigm_2_trace_retrace_ssl": {
+    "k": 2,
+    "silhouette": 0.5018,
+    "canonical_corrs": [
+      0.9784,
+      0.9422,
+      0.7861,
+      0.6483
+    ],
+    "ari_vs_forceseg": 0.3295
+  },
+  "paradigm_3_superpixel_rag": {
+    "primary_k": 2,
+    "primary_ari": 0.9466,
+    "droplet_scan_k": 2,
+    "droplet_scan_sp_sil": 0.5096
+  },
+  "paradigm_4_unmixing": {
+    "k_hysime": 5,
+    "snr_db": 10.49,
+    "recon_rmse_nN": 4.6709,
+    "mean_mixing_index": 0.3274,
+    "ari_vs_forceseg": 0.0445
+  },
+  "paradigm_5_global_atlas": {
+    "global_k": 2,
+    "global_silhouette": 0.634,
+    "scans": [
+      {
+        "dataset": "fast_WNMA_self_adjust_air_PS-LDPE_104.875deg_2026-02-22_19-28-08",
+        "n_global_phases_present": 2,
+        "global_phase_0_pct": 44.38,
+        "global_phase_1_pct": 55.62
+      },
+      {
+        "dataset": "fast_WNMA_self_adjust_air_PS-LDPE_106.0deg_2026-02-22_12-31-40",
+        "n_global_phases_present": 2,
+        "global_phase_0_pct": 4.05,
+        "global_phase_1_pct": 95.95
+      },
+      {
+        "dataset": "fast_WNMA_self_adjust_air_PS-LDPE_106.0deg_2026-02-23_09-00-56",
+        "n_global_phases_present": 1,
+        "global_phase_0_pct": 0.0,
+        "global_phase_1_pct": 100.0
+      },
+      {
+        "dataset": "fast_WNMA_self_adjust_air_PS-LDPE_106.0deg_2026-02-23_12-57-24",
+        "n_global_phases_present": 1,
+        "global_phase_0_pct": 0.07,
+        "global_phase_1_pct": 99.93
+      },
+      {
+        "dataset": "fast_WNMA_self_adjust_air_PS-LDPE_95.41176470588235deg_2026-02-22_17-05-32",
+        "n_global_phases_present": 1,
+        "global_phase_0_pct": 0.0,
+        "global_phase_1_pct": 100.0
+      },
+      {
+        "dataset": "fast_WNMA_self_adjust_air_PS-LDPE_95.41176470588235deg_2026-02-23_11-41-17",
+        "n_global_phases_present": 1,
+        "global_phase_0_pct": 0.0,
+        "global_phase_1_pct": 100.0
+      },
+      {
+        "dataset": "fast_WNMA_self_adjust_air_PS-LDPE_96.47058823529412deg_2026-02-22_22-28-13",
+        "n_global_phases_present": 1,
+        "global_phase_0_pct": 0.0,
+        "global_phase_1_pct": 100.0
+      }
+    ]
+  },
+  "paradigm_6_compression_trifecta": [
+    {
+      "mode": "Full_612pts (1x)",
+      "compression_ratio": 1.0,
+      "storage_saved_pct": 0.0,
+      "curve_rmse_nN_1_14": 0.0,
+      "indent_mae_nm_1_15": 0.0,
+      "ref_k": 2,
+      "estimated_k_1_13": 2,
+      "k_preserved": true,
+      "seg_ARI_1_13": 1.0
+    },
+    {
+      "mode": "Subsample_5x (123pts)",
+      "compression_ratio": 4.9,
+      "storage_saved_pct": 79.7,
+      "curve_rmse_nN_1_14": 0.0971,
+      "indent_mae_nm_1_15": 0.707,
+      "ref_k": 2,
+      "estimated_k_1_13": 2,
+      "k_preserved": true,
+      "seg_ARI_1_13": 0.9529
+    },
+    {
+      "mode": "Subsample_10x (62pts)",
+      "compression_ratio": 9.7,
+      "storage_saved_pct": 89.7,
+      "curve_rmse_nN_1_14": 0.1298,
+      "indent_mae_nm_1_15": 1.089,
+      "ref_k": 2,
+      "estimated_k_1_13": 2,
+      "k_preserved": true,
+      "seg_ARI_1_13": 0.8945
+    },
+    {
+      "mode": "Subsample_20x (31pts)",
+      "compression_ratio": 19.1,
+      "storage_saved_pct": 94.8,
+      "curve_rmse_nN_1_14": 1.2394,
+      "indent_mae_nm_1_15": 9.248,
+      "ref_k": 2,
+      "estimated_k_1_13": 3,
+      "k_preserved": false,
+      "seg_ARI_1_13": 0.7548
+    },
+    {
+      "mode": "Harmonic_FFT_12 (25x)",
+      "compression_ratio": 24.5,
+      "storage_saved_pct": 95.9,
+      "curve_rmse_nN_1_14": 1.4442,
+      "indent_mae_nm_1_15": 56.449,
+      "ref_k": 2,
+      "estimated_k_1_13": 3,
+      "k_preserved": false,
+      "seg_ARI_1_13": 0.4676
+    },
+    {
+      "mode": "Harmonic_FFT_6 (47x)",
+      "compression_ratio": 47.1,
+      "storage_saved_pct": 97.9,
+      "curve_rmse_nN_1_14": 1.7497,
+      "indent_mae_nm_1_15": 46.341,
+      "ref_k": 2,
+      "estimated_k_1_13": 2,
+      "k_preserved": true,
+      "seg_ARI_1_13": 0.506
+    }
+  ]
+}

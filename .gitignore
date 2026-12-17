@@ -1,0 +1,31 @@
+# Python / build / test caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# Secrets & OAuth tokens (NEVER commit!)
+.valency_tokens.json
+.env
+*.pem
+*.key
+
+# Raw experimental data & local caches (download via Google Drive link in README)
+data/raw/
+data/cache/
+*.nhf
+*.nid
+
+# Heavy intermediate binary array dumps (keep PNGs, GIF, CSVs, JSONs, BibTeX & HTML explorer)
+outputs/**/*.npz
+
+# OS / IDE clutter
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

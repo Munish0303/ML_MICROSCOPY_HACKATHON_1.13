@@ -1,0 +1,120 @@
+{
+  "stress_test": [
+    {
+      "regime": "Clean_Reference",
+      "artefact_family": "none",
+      "ref_k": 2,
+      "estimated_k": 2,
+      "k_preserved": true,
+      "ARI_vs_ref": 0.9757,
+      "silhouette": 0.439,
+      "interphase_pct": 0.39,
+      "n_flags": 0,
+      "flag_codes": NaN
+    },
+    {
+      "regime": "BluntTip_r0.04",
+      "artefact_family": "real_tip",
+      "ref_k": 2,
+      "estimated_k": 2,
+      "k_preserved": true,
+      "ARI_vs_ref": 0.8514,
+      "silhouette": 0.5188,
+      "interphase_pct": 1.46,
+      "n_flags": 0,
+      "flag_codes": NaN
+    },
+    {
+      "regime": "BluntTip_r0.10",
+      "artefact_family": "real_tip",
+      "ref_k": 2,
+      "estimated_k": 2,
+      "k_preserved": true,
+      "ARI_vs_ref": 0.4902,
+      "silhouette": 0.7435,
+      "interphase_pct": 1.54,
+      "n_flags": 2,
+      "flag_codes": "TIP_JUMP_BANDING_WARNING,TIP_JUMP_BANDING_WARNING"
+    },
+    {
+      "regime": "BluntTip_r0.20",
+      "artefact_family": "real_tip",
+      "ref_k": 2,
+      "estimated_k": 2,
+      "k_preserved": true,
+      "ARI_vs_ref": 0.3805,
+      "silhouette": 0.8567,
+      "interphase_pct": 1.17,
+      "n_flags": 3,
+      "flag_codes": "TIP_JUMP_BANDING_WARNING,TIP_JUMP_BANDING_WARNING,TOPO_SLOPE_CROSSTALK_WARNING"
+    },
+    {
+      "regime": "DoubleTip_w0.35",
+      "artefact_family": "tip_doubling",
+      "ref_k": 2,
+      "estimated_k": 2,
+      "k_preserved": true,
+      "ARI_vs_ref": 0.5796,
+      "silhouette": 0.5176,
+      "interphase_pct": 1.78,
+      "n_flags": 0,
+      "flag_codes": NaN
+    },
+    {
+      "regime": "DoubleTip_w0.70",
+      "artefact_family": "tip_doubling",
+      "ref_k": 2,
+      "estimated_k": 2,
+      "k_preserved": true,
+      "ARI_vs_ref": 0.6018,
+      "silhouette": 0.5702,
+      "interphase_pct": 2.76,
+      "n_flags": 0,
+      "flag_codes": NaN
+    },
+    {
+      "regime": "PID_Slow_I5",
+      "artefact_family": "real_PID",
+      "ref_k": 2,
+      "estimated_k": 2,
+      "k_preserved": true,
+      "ARI_vs_ref": 0.9384,
+      "silhouette": 0.4433,
+      "interphase_pct": 0.44,
+      "n_flags": 0,
+      "flag_codes": NaN
+    },
+    {
+      "regime": "PID_Lag_I2",
+      "artefact_family": "real_PID",
+      "ref_k": 2,
+      "estimated_k": 2,
+      "k_preserved": true,
+      "ARI_vs_ref": 0.8696,
+      "silhouette": 0.4678,
+      "interphase_pct": 0.9,
+      "n_flags": 0,
+      "flag_codes": NaN
+    }
+  ],
+  "active_synthetic_final": {
+    "n_curves": 655,
+    "frac_pct": 15.99,
+    "time_s": 16.38,
+    "full_grid_time_s": 102.4,
+    "time_saved_pct": 84.01,
+    "ARI_active": 0.9527,
+    "ARI_uniform": 0.9149,
+    "ARI_random": 0.83
+  },
+  "active_real_final": {
+    "n_curves": 2294,
+    "frac_pct": 14.0,
+    "time_s": 57.35,
+    "full_grid_time_s": 409.6,
+    "time_saved_pct": 86.0,
+    "ARI_active": 0.5302,
+    "ARI_uniform": 0.4076,
+    "ARI_random": 0.4173
+  }
+}

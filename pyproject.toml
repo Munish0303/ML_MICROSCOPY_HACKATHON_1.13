@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "forceseg-mcp"
+version = "0.1.0"
+description = "Physics-Aware Force Spectroscopy Segmentation, Unknown-K Material Discovery, DTMicroscope Digital Twin Active Mapping, and Live Valency MCP Polymer Attribution (Challenge 1.13)"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.24",
+    "scipy>=1.11",
+    "scikit-learn>=1.3",
+    "pandas>=2.0",
+    "matplotlib>=3.8",
+    "h5py>=3.10",
+    "sidpy>=0.12",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]

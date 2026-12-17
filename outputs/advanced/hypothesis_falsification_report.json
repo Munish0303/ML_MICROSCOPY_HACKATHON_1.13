@@ -1,0 +1,32 @@
+{
+  "dataset": "fast_WNMA_self_adjust_air_PS-LDPE_95.41176470588235deg_2026-02-22_17-05-32",
+  "k_raw": 3,
+  "k_physical": 3,
+  "valency_status": "connection_error: unhandled errors in a TaskGroup (1 sub-exception)",
+  "verdicts": [
+    {
+      "hypothesis": "H1: True 3rd Bulk Sub-Phase (e.g. Semi-Crystalline vs. Amorphous LDPE Lamellae)",
+      "test_metric": "Trace-Retrace ARI = 0.636 (req > 0.55) AND Max Step R^2 = 0.872 (req < 0.60)",
+      "verdict": "FALSIFIED",
+      "valency_citations": []
+    },
+    {
+      "hypothesis": "H2: Tip-Convolved Polymer Interphase / Mixing Boundary",
+      "test_metric": "Boundary-Adjacency Fraction = 0.324 (req > 0.55)",
+      "verdict": "FALSIFIED",
+      "valency_citations": []
+    },
+    {
+      "hypothesis": "H3: Mid-Scan Tip Contamination / Blunting Jump",
+      "test_metric": "Slow-Scan Horizontal Step R^2 = 0.872 (req > 0.65)",
+      "verdict": "SUPPORTED",
+      "valency_citations": []
+    },
+    {
+      "hypothesis": "H4: Thin-Film Substrate Stiffening (Height-Modulus Crosstalk)",
+      "test_metric": "|Spearman(Topography, Modulus)| = 0.135 (req > 0.45)",
+      "verdict": "FALSIFIED",
+      "valency_citations": []
+    }
+  ]
+}

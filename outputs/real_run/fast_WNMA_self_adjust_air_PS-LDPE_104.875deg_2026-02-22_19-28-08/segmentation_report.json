@@ -1,0 +1,114 @@
+{
+  "dataset": "fast_WNMA_self_adjust_air_PS-LDPE_104.875deg_2026-02-22_19-28-08.nhf",
+  "shape": [
+    128,
+    128
+  ],
+  "scan_size_um": [
+    20.0,
+    20.0
+  ],
+  "spring_constant_n_m": 0.28575422641699294,
+  "deflection_sens_nm_v": 136.32758675022217,
+  "estimated_k": 3,
+  "estimated_k_raw": 4,
+  "k_votes": {
+    "bic": 4,
+    "icl": 4,
+    "dpgmm": 4,
+    "raw_consensus": 4,
+    "k_physical": 3
+  },
+  "trace_retrace": {
+    "k_forward": 3,
+    "k_backward": 1,
+    "k_consistent": false,
+    "trace_retrace_ARI": 0.0,
+    "pixel_disagreement_pct": 46.39,
+    "alignment": "direct_aligned"
+  },
+  "diagnostics": {
+    "n_pca_dims_used": 3,
+    "pca_cum_var": 0.9046,
+    "interior_fraction": 0.62,
+    "interphase_fraction": 0.0142,
+    "silhouette_at_k": 0.5534,
+    "min_mahalanobis_at_k": 4.065,
+    "tip_jump_merge_notes": [
+      "Merged raw phases 1 & 2 (shared horizontal tip-jump near row 65/128)"
+    ]
+  },
+  "phase_stats": [
+    {
+      "phase_id": 0,
+      "n_pixels": 8784,
+      "area_pct": 53.61,
+      "modulus_dmt_gpa_median": 0.0022,
+      "modulus_dmt_gpa_iqr": 0.0377,
+      "modulus_jkr_gpa_median": 0.0022,
+      "adhesion_nN_median": 2.274,
+      "adhesion_nN_iqr": 6.702,
+      "dissipation_aJ_median": 1085.66,
+      "indentation_nm_median": 287.54,
+      "topography_nm_median": 15.25,
+      "mean_entropy": 0.0,
+      "tabor_mu": 46.371,
+      "work_of_adhesion_mJ_m2": 36.19,
+      "contact_regime": "JKR"
+    },
+    {
+      "phase_id": 1,
+      "n_pixels": 5244,
+      "area_pct": 32.01,
+      "modulus_dmt_gpa_median": 0.0105,
+      "modulus_dmt_gpa_iqr": 4.445,
+      "modulus_jkr_gpa_median": 0.009,
+      "adhesion_nN_median": 8.153,
+      "adhesion_nN_iqr": 6.355,
+      "dissipation_aJ_median": 2614.48,
+      "indentation_nm_median": 54.35,
+      "topography_nm_median": -26.47,
+      "mean_entropy": 0.0,
+      "tabor_mu": 38.494,
+      "work_of_adhesion_mJ_m2": 129.75,
+      "contact_regime": "JKR"
+    },
+    {
+      "phase_id": 2,
+      "n_pixels": 2356,
+      "area_pct": 14.38,
+      "modulus_dmt_gpa_median": 0.0382,
+      "modulus_dmt_gpa_iqr": 0.05,
+      "modulus_jkr_gpa_median": 0.0333,
+      "adhesion_nN_median": 5.959,
+      "adhesion_nN_iqr": 1.751,
+      "dissipation_aJ_median": 700.36,
+      "indentation_nm_median": 20.03,
+      "topography_nm_median": 45.69,
+      "mean_entropy": 0.0,
+      "tabor_mu": 13.161,
+      "work_of_adhesion_mJ_m2": 94.84,
+      "contact_regime": "JKR"
+    }
+  ],
+  "artifact_flags": [
+    {
+      "code": "TIP_JUMP_BANDING_WARNING",
+      "phase_id": 1,
+      "severity": "HIGH",
+      "split_row": 65,
+      "step_r2": 0.705,
+      "row_corr": 0.757,
+      "message": "Phase 1 shows an abrupt horizontal step-change near row 65/128 (step R^2=0.71), consistent with mid-scan tip contamination/blunting rather than a distinct bulk polymer phase."
+    },
+    {
+      "code": "TIP_JUMP_BANDING_WARNING",
+      "phase_id": 2,
+      "severity": "HIGH",
+      "split_row": 87,
+      "step_r2": 0.874,
+      "row_corr": 0.84,
+      "message": "Phase 2 shows an abrupt horizontal step-change near row 87/128 (step R^2=0.87), consistent with mid-scan tip contamination/blunting rather than a distinct bulk polymer phase."
+    }
+  ]
+}

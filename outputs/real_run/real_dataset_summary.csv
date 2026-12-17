@@ -1,0 +1,8 @@
+dataset,estimated_k,estimated_k_raw,k_bic,k_icl,k_dpgmm,trace_retrace_ARI,trace_retrace_k_match,silhouette,min_mahalanobis,interphase_pct,n_artifact_flags
+fast_WNMA_self_adjust_air_PS-LDPE_104.875deg_2026-02-22_19-28-08.nhf,3,4,4,4,4,0.0,False,0.5534,4.065,1.42,2
+fast_WNMA_self_adjust_air_PS-LDPE_106.0deg_2026-02-22_12-31-40.nhf,1,2,2,2,2,1.0,True,0.4609,7.66,0.0,2
+fast_WNMA_self_adjust_air_PS-LDPE_106.0deg_2026-02-23_09-00-56.nhf,1,1,1,1,1,1.0,True,0.0,0.0,0.0,0
+fast_WNMA_self_adjust_air_PS-LDPE_106.0deg_2026-02-23_12-57-24.nhf,2,2,2,2,2,0.0,False,0.6114,5.885,0.45,0
+fast_WNMA_self_adjust_air_PS-LDPE_95.41176470588235deg_2026-02-22_17-05-32.nhf,2,3,3,3,3,0.4877,False,0.3829,4.559,2.48,3
+fast_WNMA_self_adjust_air_PS-LDPE_95.41176470588235deg_2026-02-23_11-41-17.nhf,2,2,2,2,2,0.7293,True,0.4667,3.927,1.92,0
+fast_WNMA_self_adjust_air_PS-LDPE_96.47058823529412deg_2026-02-22_22-28-13.nhf,1,1,1,1,1,1.0,True,0.0,0.0,0.0,0

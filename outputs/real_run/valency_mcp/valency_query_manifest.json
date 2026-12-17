@@ -1,0 +1,68 @@
+[
+  {
+    "query_id": "Q_1_PRIORS_01",
+    "stage": "1_polymer_priors",
+    "target_id": "GLOBAL",
+    "tool_name": "semantic_search_papers",
+    "arguments": {
+      "query": "atomic force microscopy nanomechanical mapping PS-LDPE polymer blend PS LDPE Young modulus adhesion dissipation",
+      "limit": 6
+    },
+    "scientific_rationale": "Retrieve peer-reviewed AFM nanomechanical reference benchmarks for phase-separated polymer blends."
+  },
+  {
+    "query_id": "Q_1_PRIORS_02",
+    "stage": "1_polymer_priors",
+    "target_id": "GLOBAL",
+    "tool_name": "semantic_search_papers",
+    "arguments": {
+      "query": "AFM off-resonance tapping WaveMode PeakForce QNM force spectroscopy polymer blend segmentation",
+      "limit": 6
+    },
+    "scientific_rationale": "Retrieve WaveMode / off-resonance force-spectroscopy methodology and polymer segmentation literature."
+  },
+  {
+    "query_id": "Q_2_PHASE_0",
+    "stage": "2_phase_attribution",
+    "target_id": "Phase_0",
+    "tool_name": "semantic_search_papers",
+    "arguments": {
+      "query": "AFM force spectroscopy soft semi-crystalline polymer elastic modulus 0.03 GPa adhesion 14.6 nN viscoelastic dissipation JKR",
+      "limit": 6
+    },
+    "scientific_rationale": "Match blindly segmented Phase 0 (E=0.031 GPa, F_adh=14.56 nN, Diss=3578.9 aJ, Tabor mu=27.33) against peer-reviewed AFM polymer literature."
+  },
+  {
+    "query_id": "Q_2_PHASE_1",
+    "stage": "2_phase_attribution",
+    "target_id": "Phase_1",
+    "tool_name": "semantic_search_papers",
+    "arguments": {
+      "query": "AFM force spectroscopy stiff glassy polymer elastic modulus 6.17 GPa adhesion 17.9 nN viscoelastic dissipation Maugis-Dugdale Transition",
+      "limit": 6
+    },
+    "scientific_rationale": "Match blindly segmented Phase 1 (E=6.167 GPa, F_adh=17.94 nN, Diss=3712.0 aJ, Tabor mu=0.93) against peer-reviewed AFM polymer literature."
+  },
+  {
+    "query_id": "Q_3_TABOR_01",
+    "stage": "3_tabor_mechanics_audit",
+    "target_id": "AUDIT_GLOBAL",
+    "tool_name": "semantic_search_papers",
+    "arguments": {
+      "query": "AFM contact mechanics DMT JKR Maugis Dugdale Tabor parameter polymer adhesion modulus error",
+      "limit": 6
+    },
+    "scientific_rationale": "Audit DMT vs JKR applicability using the dimensionless Tabor parameter mu_T."
+  },
+  {
+    "query_id": "Q_3_TABOR_02",
+    "stage": "3_tabor_mechanics_audit",
+    "target_id": "AUDIT_GLOBAL",
+    "tool_name": "semantic_search_papers",
+    "arguments": {
+      "query": "AFM force spectroscopy polymer viscoelastic rate dependence tip contamination artifact thin film substrate effect",
+      "limit": 6
+    },
+    "scientific_rationale": "Identify experimental nanomechanical artifacts (tip contamination, viscoelastic frequency shift, substrate stiffening)."
+  }
+]

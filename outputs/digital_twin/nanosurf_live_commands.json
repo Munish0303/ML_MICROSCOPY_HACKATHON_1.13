@@ -1,0 +1,40 @@
+{
+  "bridge_summary": {
+    "dry_run": true,
+    "n_points_requested": 2294,
+    "sample_commands": [
+      "spm.spectroscopy.move_and_acquire(x=3.937e-08, y=3.937e-08)",
+      "spm.spectroscopy.move_and_acquire(x=2.756e-07, y=3.937e-08)",
+      "spm.spectroscopy.move_and_acquire(x=5.512e-07, y=3.937e-08)",
+      "spm.spectroscopy.move_and_acquire(x=7.874e-07, y=3.937e-08)",
+      "spm.spectroscopy.move_and_acquire(x=1.063e-06, y=3.937e-08)"
+    ]
+  },
+  "command_log": [
+    "spm.imaging.scan_range_x = 5.000e-06",
+    "spm.imaging.scan_range_y = 5.000e-06",
+    "spm.imaging.points_per_line = 256",
+    "spm.imaging.lines = 256",
+    "spm.imaging.line_rate = 1.0",
+    "spm.spectroscopy.move_and_acquire(x=3.937e-08, y=3.937e-08)",
+    "spm.spectroscopy.move_and_acquire(x=2.756e-07, y=3.937e-08)",
+    "spm.spectroscopy.move_and_acquire(x=5.512e-07, y=3.937e-08)",
+    "spm.spectroscopy.move_and_acquire(x=7.874e-07, y=3.937e-08)",
+    "spm.spectroscopy.move_and_acquire(x=1.063e-06, y=3.937e-08)",
+    "spm.spectroscopy.move_and_acquire(x=1.299e-06, y=3.937e-08)",
+    "spm.spectroscopy.move_and_acquire(x=1.575e-06, y=3.937e-08)",
+    "spm.spectroscopy.move_and_acquire(x=1.850e-06, y=3.937e-08)",
+    "spm.spectroscopy.move_and_acquire(x=2.087e-06, y=3.937e-08)",
+    "spm.spectroscopy.move_and_acquire(x=2.362e-06, y=3.937e-08)",
+    "spm.spectroscopy.move_and_acquire(x=2.598e-06, y=3.937e-08)",
+    "spm.spectroscopy.move_and_acquire(x=2.874e-06, y=3.937e-08)",
+    "spm.spectroscopy.move_and_acquire(x=3.110e-06, y=3.937e-08)",
+    "spm.spectroscopy.move_and_acquire(x=3.386e-06, y=3.937e-08)",
+    "spm.spectroscopy.move_and_acquire(x=3.661e-06, y=3.937e-08)",
+    "spm.spectroscopy.move_and_acquire(x=3.898e-06, y=3.937e-08)",
+    "spm.spectroscopy.move_and_acquire(x=4.173e-06, y=3.937e-08)",
+    "spm.spectroscopy.move_and_acquire(x=4.409e-06, y=3.937e-08)",
+    "spm.spectroscopy.move_and_acquire(x=4.685e-06, y=3.937e-08)",
+    "spm.spectroscopy.move_and_acquire(x=4.961e-06, y=3.937e-08)"
+  ]
+}

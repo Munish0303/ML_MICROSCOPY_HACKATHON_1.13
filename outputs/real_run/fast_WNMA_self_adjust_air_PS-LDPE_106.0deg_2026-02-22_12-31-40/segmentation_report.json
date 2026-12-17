@@ -1,0 +1,80 @@
+{
+  "dataset": "fast_WNMA_self_adjust_air_PS-LDPE_106.0deg_2026-02-22_12-31-40.nhf",
+  "shape": [
+    128,
+    128
+  ],
+  "scan_size_um": [
+    20.0,
+    20.0
+  ],
+  "spring_constant_n_m": 0.3047029505201224,
+  "deflection_sens_nm_v": 133.11692039174426,
+  "estimated_k": 1,
+  "estimated_k_raw": 2,
+  "k_votes": {
+    "bic": 2,
+    "icl": 2,
+    "dpgmm": 2,
+    "raw_consensus": 2,
+    "k_physical": 1
+  },
+  "trace_retrace": {
+    "k_forward": 1,
+    "k_backward": 1,
+    "k_consistent": true,
+    "trace_retrace_ARI": 1.0,
+    "pixel_disagreement_pct": 0.0,
+    "alignment": "direct_aligned"
+  },
+  "diagnostics": {
+    "n_pca_dims_used": 4,
+    "pca_cum_var": 0.9632,
+    "interior_fraction": 0.62,
+    "interphase_fraction": 0.0,
+    "silhouette_at_k": 0.4609,
+    "min_mahalanobis_at_k": 7.66,
+    "tip_jump_merge_notes": [
+      "Merged raw phases 0 & 1 (shared horizontal tip-jump near row 41/128)"
+    ]
+  },
+  "phase_stats": [
+    {
+      "phase_id": 0,
+      "n_pixels": 16384,
+      "area_pct": 100.0,
+      "modulus_dmt_gpa_median": 0.0112,
+      "modulus_dmt_gpa_iqr": 0.0167,
+      "modulus_jkr_gpa_median": 0.0087,
+      "adhesion_nN_median": 8.694,
+      "adhesion_nN_iqr": 2.74,
+      "dissipation_aJ_median": 1483.19,
+      "indentation_nm_median": 46.94,
+      "topography_nm_median": -3.47,
+      "mean_entropy": 0.0,
+      "tabor_mu": 38.271,
+      "work_of_adhesion_mJ_m2": 138.38,
+      "contact_regime": "JKR"
+    }
+  ],
+  "artifact_flags": [
+    {
+      "code": "TIP_JUMP_BANDING_WARNING",
+      "phase_id": 0,
+      "severity": "HIGH",
+      "split_row": 41,
+      "step_r2": 0.85,
+      "row_corr": 0.879,
+      "message": "Phase 0 shows an abrupt horizontal step-change near row 41/128 (step R^2=0.85), consistent with mid-scan tip contamination/blunting rather than a distinct bulk polymer phase."
+    },
+    {
+      "code": "TIP_JUMP_BANDING_WARNING",
+      "phase_id": 1,
+      "severity": "HIGH",
+      "split_row": 41,
+      "step_r2": 0.85,
+      "row_corr": 0.879,
+      "message": "Phase 1 shows an abrupt horizontal step-change near row 41/128 (step R^2=0.85), consistent with mid-scan tip contamination/blunting rather than a distinct bulk polymer phase."
+    }
+  ]
+}

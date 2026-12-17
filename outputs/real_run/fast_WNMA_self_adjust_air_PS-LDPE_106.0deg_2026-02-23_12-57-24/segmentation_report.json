@@ -1,0 +1,76 @@
+{
+  "dataset": "fast_WNMA_self_adjust_air_PS-LDPE_106.0deg_2026-02-23_12-57-24.nhf",
+  "shape": [
+    128,
+    128
+  ],
+  "scan_size_um": [
+    5.0,
+    5.0
+  ],
+  "spring_constant_n_m": 0.33520886845467956,
+  "deflection_sens_nm_v": 124.15431139671439,
+  "estimated_k": 2,
+  "estimated_k_raw": 2,
+  "k_votes": {
+    "bic": 2,
+    "icl": 2,
+    "dpgmm": 2,
+    "raw_consensus": 2,
+    "k_physical": 2
+  },
+  "trace_retrace": {
+    "k_forward": 2,
+    "k_backward": 1,
+    "k_consistent": false,
+    "trace_retrace_ARI": 0.0,
+    "pixel_disagreement_pct": 26.9,
+    "alignment": "direct_aligned"
+  },
+  "diagnostics": {
+    "n_pca_dims_used": 3,
+    "pca_cum_var": 0.9032,
+    "interior_fraction": 0.62,
+    "interphase_fraction": 0.0045,
+    "silhouette_at_k": 0.6114,
+    "min_mahalanobis_at_k": 5.885,
+    "tip_jump_merge_notes": []
+  },
+  "phase_stats": [
+    {
+      "phase_id": 0,
+      "n_pixels": 11976,
+      "area_pct": 73.1,
+      "modulus_dmt_gpa_median": 0.0312,
+      "modulus_dmt_gpa_iqr": 5.5803,
+      "modulus_jkr_gpa_median": 0.0242,
+      "adhesion_nN_median": 14.565,
+      "adhesion_nN_iqr": 3.449,
+      "dissipation_aJ_median": 3578.9,
+      "indentation_nm_median": 28.58,
+      "topography_nm_median": 3.33,
+      "mean_entropy": 0.0,
+      "tabor_mu": 27.331,
+      "work_of_adhesion_mJ_m2": 231.81,
+      "contact_regime": "JKR"
+    },
+    {
+      "phase_id": 1,
+      "n_pixels": 4408,
+      "area_pct": 26.9,
+      "modulus_dmt_gpa_median": 6.1673,
+      "modulus_dmt_gpa_iqr": 1.044,
+      "modulus_jkr_gpa_median": 4.3739,
+      "adhesion_nN_median": 17.939,
+      "adhesion_nN_iqr": 2.923,
+      "dissipation_aJ_median": 3712.02,
+      "indentation_nm_median": 0.8,
+      "topography_nm_median": 3.86,
+      "mean_entropy": 0.0,
+      "tabor_mu": 0.926,
+      "work_of_adhesion_mJ_m2": 285.51,
+      "contact_regime": "Maugis-Dugdale Transition"
+    }
+  ],
+  "artifact_flags": []
+}

@@ -1,0 +1,7 @@
+mode,compression_ratio,storage_saved_pct,curve_rmse_nN_1_14,indent_mae_nm_1_15,ref_k,estimated_k_1_13,k_preserved,seg_ARI_1_13
+Full_612pts (1x),1.0,0.0,0.0,0.0,2,2,True,1.0
+Subsample_5x (123pts),4.9,79.7,0.0971,0.707,2,2,True,0.9529
+Subsample_10x (62pts),9.7,89.7,0.1298,1.089,2,2,True,0.8945
+Subsample_20x (31pts),19.1,94.8,1.2394,9.248,2,3,False,0.7548
+Harmonic_FFT_12 (25x),24.5,95.9,1.4442,56.449,2,3,False,0.4676
+Harmonic_FFT_6 (47x),47.1,97.9,1.7497,46.341,2,2,True,0.506
