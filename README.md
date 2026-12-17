@@ -21,16 +21,17 @@
 
 ## Quickstart
 ```bash
-# 1. Install dependencies
+# 1. Install dependencies (includes pycroscopy/DTMicroscope)
 pip install -r requirements.txt
 
-# 2. Run automated verification suite (7/7 tests in ~21s)
+# 2. Run automated verification suite (works out-of-the-box without raw data; 7/7 tests in ~21s)
 pytest tests/ -v
 
 # 3. Run synthetic ground-truth benchmark (K = 1..4 + TipJump)
 python scripts/run_benchmarks.py
 
-# 4. Run full Forward + Backward pipeline on all 7 real Nanosurf .nhf files
+# 4. Download the Nanosurf Challenge 1.13 dataset (optional, ~4.8 GB) and run Forward + Backward pipeline
+python -m gdown "https://drive.google.com/drive/folders/1unetbnQ4xjkuG20zNpOVhn8xD7q-akBs?usp=drive_link" -O data/raw
 python scripts/run_pipeline.py --data-root data/raw --out-dir outputs/real_run
 
 # 5. Run DTMicroscope stress test + active force-mapping + animated GIF
